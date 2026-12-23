@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"start":"node room.mjs"},"dependencies":{"ws":"^8.18.3"}}
